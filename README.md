@@ -1,5 +1,4 @@
-# Kanaung-sentinel
- Kanaung Sentinel — Telecom Disaster Resilience for Myanmar's Sagaing Fault
+
 # 👋 Hi, I'm Pyae Phyo Kyaw
 
 🎓 Mechatronics Engineering Student at Thanlyin Technological University  
