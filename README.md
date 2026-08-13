@@ -34,7 +34,7 @@ Built a two-layer telecom disaster-resilience system for Myanmar's Sagaing Fault
 ## 📫 Connect with Me
 
 - [LinkedIn] (https://www.linkedin.com/in/pyae-phyo-kyaw-819549375)
-- [GitHub](https://github.com/zenjoro81)
+- [GitHub](https://github.com/zenjoro81-hue)
 
 ---
 
